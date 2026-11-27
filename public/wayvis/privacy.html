@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Wayvis（試験版）プライバシーポリシー — waiteu</title>
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-waiteu-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-waiteu-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon-waiteu.png">
+<meta name="description" content="Wayvis の試験版のプライバシーポリシー。取得する情報、送信の時期、保存の期間、削除の依頼を定めています。">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://waiteu.dev/wayvis/privacy">
+<meta property="og:title" content="Wayvis（試験版）プライバシーポリシー — waiteu">
+<meta property="og:description" content="Wayvis の試験版のプライバシーポリシー。取得する情報、送信の時期、保存の期間、削除の依頼を定めています。">
+<meta property="og:locale" content="ja_JP">
+<link rel="canonical" href="https://waiteu.dev/wayvis/privacy">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --accent: #d9724c;
+    /* 文字にはaccentを使わない。ライトの#d9724cは2.96:1しか出ない */
+    --accent-text: #a84726;
+    --bg: #f7f4ef;
+    --fg: #2b2723;
+    --muted: rgba(43, 39, 35, .68);
+    --muted-strong: rgba(43, 39, 35, .66);
+    --card: #f2ede4;
+    --line: rgba(43, 39, 35, .12);
+    --footer: rgba(43, 39, 35, .66);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --accent: #e8875f;
+      --accent-text: #e8875f;
+      --bg: #221e1a;
+      --fg: #f2ede6;
+      --muted: rgba(242, 237, 230, .64);
+      --muted-strong: rgba(242, 237, 230, .52);
+      --card: #2c2621;
+      --line: rgba(242, 237, 230, .14);
+      --footer: rgba(242, 237, 230, .52);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Noto Sans JP", sans-serif;
+    display: flex;
+    justify-content: center;
+    line-height: 1.75;
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .page {
+    width: 100%;
+    max-width: 760px;
+    padding: 56px 24px 64px;
+    animation: fadeInUp .5s ease both;
+  }
+
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-bottom: 28px;
+  }
+  .back:hover { color: var(--accent-text); }
+
+  h1 {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    margin: 0 0 6px;
+  }
+  .meta {
+    font-size: 12.5px;
+    color: var(--muted-strong);
+    margin: 0 0 8px;
+  }
+  .rule {
+    width: 40px;
+    height: 2px;
+    background: var(--accent);
+    border: none;
+    margin: 18px 0 26px;
+  }
+
+  .lead {
+    font-size: 14.5px;
+    color: var(--muted);
+    margin: 0 0 30px;
+  }
+
+  section { margin: 0 0 26px; }
+  h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    padding-top: 6px;
+  }
+  h2 .num {
+    color: var(--accent-text);
+    margin-right: 8px;
+  }
+  p { margin: 0 0 12px; font-size: 14px; color: var(--fg); }
+  ul { margin: 0 0 12px; padding-left: 1.2em; }
+  li { font-size: 14px; margin-bottom: 7px; }
+  .fine { color: var(--muted); }
+
+  .footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--footer);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .footer a { color: var(--footer); text-decoration: none; }
+  .footer a:hover { color: var(--accent-text); }
+
+  @media (min-width: 760px) {
+    .page { padding: 88px 40px 88px; }
+    h1 { font-size: 32px; }
+    .lead { font-size: 15.5px; }
+    h2 { font-size: 19px; }
+    p, li { font-size: 15px; }
+  }
+
+  /* --- モーション抑制 --- */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: .001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: .001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--card)}
+  .tablewrap{overflow-x:auto}
+  ol.gou{list-style:none;padding-left:0;margin:6px 0 0}
+  ol.gou .gn{display:inline-block;min-width:2.6em}
+</style>
+</head>
+<body>
+  <!-- 公開前: 空欄〔 〕と【要確認】を全て埋める／制定日／robots を index, follow に（--publish）／sitemapへ足す。確定前にpushしない -->
+  <main class="page">
+    <a class="back" href="https://waiteu.dev/"><span aria-hidden="true">←</span> waiteu.dev</a>
+
+    <h1>Wayvis（試験版）プライバシーポリシー</h1>
+    <p class="meta">制定・最終改定日: 〔日付〕<br>運営者: waiteu（個人事業主）<br>お問い合わせ: contact@waiteu.dev</p>
+    <hr class="rule">
+
+    <p class="lead">waiteu（以下「運営者」）は、ナビアプリ「Wayvis」の試験版（以下「本アプリ」）における利用者の情報の取扱いについて、以下のとおり定めます。</p>
+
+    <section>
+      <h2>第1条（端末内で利用する情報）</h2>
+      <ol>
+        <li value="1">本アプリは、案内のために、現在地、カメラの映像、端末の動きの情報（加速度・向き・気圧）を端末内で利用します。現在地は、本アプリを使用している間に限り利用し、バックグラウンドでは利用しません。</li>
+        <li value="2">本アプリは、音声を取得しません。</li>
+      </ol>
+    </section>
+    <section>
+      <h2>第2条（必要な通信）</h2>
+      <p>本アプリは、利用者の同意を得たうえで、次の通信を行います。これらは本アプリの利用に必要であり、個別に停止することはできません。</p>
+      <ol>
+        <li value="1">地図と道路のデータの取得：現在地・目的地・コース・表示中の地図の周辺について、約5km四方の区画ごとに、走行中も含めて取得します。取得した区画から、おおよその現在地が配信元に分かります。</li>
+        <li value="2">経路の作成：出発地（通常は現在地）、目的地、経由地、時刻（5分単位）、経路の条件を送信します。経路を作り直す際は、現在地1地点を送信します。</li>
+        <li value="3">検索：入力した文字と、現在地または地図の中心を含む2度四方程度の地域を送信します。</li>
+        <li value="4">気象庁の大雨の注意報・警報の取得：東京都の注意報・警報を取得します。利用者の位置は送信しません。この際、通信に伴うIPアドレスが気象庁に届きます。</li>
+        <li value="5">第2号及び第3号のサーバーは、過度なアクセスを防ぐため、IPアドレスを、1分間のアクセス回数を数える間だけ使い、保存しません。</li>
+        <li value="6">全利用者に共通のデータ（全国と1都3県の検索用データ、区画の一覧、ホームの地図の全国の下地、地図を縮めた時の全国の粗い地図、通れない道の知らせの一覧（約10分ごとに更新）、試験版を停止するための通知）は、同意の前にも取得することがあります。この取得では、位置を送信しません。</li>
+        <li value="7">本アプリの通信には、iOSが自動で付ける情報（アプリの名前と版、iOSのおおよその版、端末の言語の設定など）が含まれることがあります。</li>
+      </ol>
+    </section>
+    <section>
+      <h2>第3条（改善への協力）</h2>
+      <ol>
+        <li value="1">利用者が「アプリの改善に協力する」を選択した場合に限り、運営者は次の情報を取得します。
+          <ol class="gou">
+            <li><span class="gn">(1)</span> 走行の記録（走った道の位置の連続、車の動き、車線内の位置、案内の出来事、メモリの使用量）</li>
+            <li><span class="gn">(2)</span> カメラの映像</li>
+            <li><span class="gn">(3)</span> 通れなかった道の知らせ（読み取った文字を含み、時刻は日付と1時間単位まで。写真は、利用者が「写真も送る」を選択した場合に限ります）。走行の終了後の一覧で、利用者が1件ずつ選択したものに限ります。</li>
+            <li><span class="gn">(4)</span> 読めなかった看板の画像（看板と分かったが読めなかった部分の画像、ならびにその分岐の種類と番号、案内した側、来た向き、月、時間帯、地図上の行き先の名前）。読めなかった看板があった時に自動で送信します。利用者は、設定の「看板」でこれを停止できます。2. 前項第1号及び第2号の情報は、走行の終了後、Wi-Fi接続時に限り送信します。3. 走行の記録と通れなかった道の知らせに含まれる位置のうち、出発地と到着地から半径500m以内のものは、送信の前に端末内で削除します。ただし、途中の経路から、よく通る場所がおおよそ分かる場合があります。看板の画像の送信と、第2条第2号の送信は、この削除の対象外です。通れなかった道の知らせでは、途中で車を停めた所のまわりの位置も削除します。4. カメラの映像は、サーバーで顔・人・ナンバーにぼかし処理を行います。処理前の映像は、処理の後に直ちに削除し、処理が済んでいないものも、受け取りから遅くとも48時間で削除します。運営者が見るのは、処理後の映像に限ります。看板の画像と通れなかった道の写真は、端末で顔・人・ナンバーにぼかし処理を行い、撮影の日時や位置などの付加情報を削除してから送信します。5. 第1項の情報は、本アプリの案内の改善と検証、及び学習にのみ利用します。学習は運営者の管理する環境（Microsoft Azure）の中で行い、学習に使う映像は、ぼかし処理の後のものに限ります。他の利用者への配布、紹介、広告には利用しません。ただし、看板から読み取った情報は、第5条第2項のとおり他の利用者の案内に利用します。6. 利用者は、設定からいつでも協力を取りやめることができます。項目ごとに取りやめることもできます。取りやめる前に送信した情報は、第5条の期間に従って削除します。早く削除したい場合は、第7条により依頼できます。</li>
+          </ol>
+        </li>
+      </ol>
+    </section>
+    <section>
+      <h2>第4条（走行ごとの件数）</h2>
+      <p>利用者が前条の協力を選択しない場合も、本アプリは走行ごとの件数（アプリが停止したか、目的地に到着したか、案内を表示した回数、アプリの版）を送信します。位置は含みません。利用者は、設定からこれを停止できます。</p>
+    </section>
+    <section>
+      <h2>第5条（保存の期間）</h2>
+      <ol>
+        <li value="1">走行の記録と、ぼかし処理後の映像は、試験版の終了時に削除します。終了は本アプリ内でお知らせします。</li>
+        <li value="2">看板の画像は、サーバーで文字を読み取るためにだけ使い、保存せずに、読み取りの後すぐに破棄します。読み取った結果は、他の利用者の案内のために看板の一覧に保存し、撮影した利用者とは結び付けません。保存するのは、分岐の種類と番号、場所の区画、分岐までの道のり、案内した側、来た向き、読み取った行き先・道路の番号などの文字、月と時間帯ごとの件数です。一覧の各件は、看板を見た月を含む13か月を過ぎ、同じ組（分岐、来た向き、時間帯など）にそれより新しい件がある時に削除します。新しい件がない組では、最も新しい月の件を、新しい件が届くまで期限を定めずに残すことがあります。分岐の手前の写真は、今の試験版では送信しません。</li>
+        <li value="3">通れなかった道の写真と読み取った文字は運営者のみが閲覧し、14日で削除します。元の知らせは3日以内に削除し、集計した件数は知らせの内容が終了するまで（最長30日）保存します。</li>
+        <li value="4">走行ごとの件数は、試験版の終了時に削除します。</li>
+        <li value="5">第2条第2号及び第3号の情報は保存しません。</li>
+        <li value="6">集計した数値（到着の割合など、1回ごとの記録を含まないもの）は、試験版の終了後も残ることがあります。</li>
+      </ol>
+    </section>
+    <section>
+      <h2>第6条（識別の番号を付けないこと）</h2>
+      <ol>
+        <li value="1">運営者は、利用者を識別する番号や、走行の回どうしを結び付ける番号を付けません。</li>
+        <li value="2">走行ごとに、その回限りの番号を、走行の終了画面と記録の一覧に表示します。</li>
+      </ol>
+    </section>
+    <section>
+      <h2>第7条（削除の依頼）</h2>
+      <ol>
+        <li value="1">利用者が前条第2項の番号をcontact@waiteu.devへ知らせた場合、運営者はその回の走行の記録と映像を削除します。</li>
+        <li value="2">通れなかった道の知らせと、看板の情報は、利用者と結び付けていないため、送信の後に個別に削除することはできません。</li>
+        <li value="3">TestFlightの招待に使ったメールアドレスと名前、TestFlightからの意見は、依頼に応じて削除します。</li>
+        <li value="4">本アプリを削除すると、端末内の情報（設定・走行の記録）も削除されます。</li>
+      </ol>
+    </section>
+    <section>
+      <h2>第8条（AppleのTestFlightを通じて届く情報）</h2>
+      <p>本アプリはAppleのTestFlightで配布します。次の情報がAppleを通じて運営者に届くことがあります。</p>
+      <ol>
+        <li value="1">招待に使うメールアドレスと名前（メールで招待した場合に限ります）</li>
+        <li value="2">本アプリが停止した際の記録。端末の設定にかかわらず、自動で届きます。端末の機種、OSの版、停止した時刻と起動した時刻、端末と運営者の組み合わせごとに決まる識別子、停止した時の処理の内容が含まれます。</li>
+        <li value="3">利用者がTestFlightから送信する意見とスクリーンショット（地図と現在地が写る場合があります）。あわせて、端末の機種、OSの版、電池の残量、携帯電話の会社、通信の種類、空き容量、画面の解像度、言語と地域、タイムゾーンが届きます。</li>
+      </ol>
+      <p>運営者は、これらの情報を試験の連絡と不具合の修正にのみ利用し、試験版の終了から30日以内に、運営者が管理する範囲（App Store Connectのテスターの登録と、運営者が保存した写し）から削除します。App Store Connect上の停止の記録は、Appleの定めにより、届いてから120日で取得できなくなります。Appleが保持する情報は、Appleのプライバシーポリシーに従って扱われます。</p>
+    </section>
+    <section>
+      <h2>第9条（第三者への提供と委託）</h2>
+      <ol>
+        <li value="1">運営者は、法令に基づく場合を除き、利用者の情報を第三者に提供しません。広告と解析のための外部の仕組みは利用しません。</li>
+        <li value="2">運営者は、サーバーとしてMicrosoft Azure（東日本）を、データの配信にCloudflareを利用します。Cloudflareは、配信のために利用者のIPアドレスなどを取り扱い、主に米国と欧州経済領域で保存します。運営者は、Cloudflareの配信の記録（IPアドレスを含むもの）を取得する設定にしておらず、運営者が見られるのは件数などの集計に限ります。</li>
+      </ol>
+    </section>
+    <section>
+      <h2>第10条（写り込み）</h2>
+      <p>カメラの映像には、通行人や他の車が写る場合があります。運営者は、第3条第4項のとおり、顔・人・ナンバーにぼかし処理を行い、処理前の映像を削除します。</p>
+    </section>
+    <section>
+      <h2>第11条（安全管理）</h2>
+      <p>運営者は、利用者の情報を守るため、次の措置を講じています。</p>
+      <ol>
+        <li value="1">通信はHTTPSに限り、暗号化されていない接続は受け付けません。</li>
+        <li value="2">情報の保存先は非公開とし、共有のキーによる読み書きを停止したうえで、運営者が管理するIDによる利用に限っています。</li>
+        <li value="3">各サーバーには、必要な保存先にだけ書き込める権限を与えています。処理前の映像の保存先では、書き込みの権限による読み出しや一覧の取得はできません。</li>
+        <li value="4">走行の記録と映像の送信は、Appleの仕組みで正規の本アプリと確かめたものに限って受け付けます。</li>
+        <li value="5">保存した情報を閲覧できるのは、運営者に限ります。</li>
+        <li value="6">サーバーへの通信の記録（アクセスログ）と診断の記録は取得していません。</li>
+        <li value="7">署名に使う鍵は、外へ取り出せない形で保管しています。</li>
+        <li value="8">保存先の権限の変更や削除があった場合は、運営者に通知が届くようにしています。</li>
+        <li value="9">保存の期間を過ぎた情報は、定期的な削除の処理と、保存先の設定による自動削除を重ねて行います。</li>
+      </ol>
+    </section>
+    <section>
+      <h2>第12条（事業者と問い合わせ先）</h2>
+      <ul>
+        <li>事業者：waiteu（屋号・個人事業主）</li>
+        <li>氏名・住所：個人情報保護法第32条に基づき、本人の求めに応じて遅滞なく回答します。</li>
+        <li>問い合わせ：contact@waiteu.dev</li>
+      </ul>
+    </section>
+    <section>
+      <h2>第13条（改定）</h2>
+      <p>運営者は、本ポリシーを改定する場合、本アプリ内とこのページでお知らせします。送信する情報を増やす場合は、改めて同意を得ます。</p>
+    </section>
+
+    <div class="footer">
+      <span>© waiteu</span>
+      <a href="https://waiteu.dev/">waiteu.dev</a>
+    </div>
+  </main>
+</body>
+</html>

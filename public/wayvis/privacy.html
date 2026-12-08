@@ -18,148 +18,30 @@
 <link rel="canonical" href="https://waiteu.dev/wayvis/privacy">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --accent: #d9724c;
-    /* 文字にはaccentを使わない。ライトの#d9724cは2.96:1しか出ない */
-    --accent-text: #a84726;
-    --bg: #f7f4ef;
-    --fg: #2b2723;
-    --muted: rgba(43, 39, 35, .68);
-    --muted-strong: rgba(43, 39, 35, .66);
-    --card: #f2ede4;
-    --line: rgba(43, 39, 35, .12);
-    --footer: rgba(43, 39, 35, .66);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --accent: #e8875f;
-      --accent-text: #e8875f;
-      --bg: #221e1a;
-      --fg: #f2ede6;
-      --muted: rgba(242, 237, 230, .64);
-      --muted-strong: rgba(242, 237, 230, .52);
-      --card: #2c2621;
-      --line: rgba(242, 237, 230, .14);
-      --footer: rgba(242, 237, 230, .52);
-    }
-  }
-
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    min-height: 100vh;
-    background: var(--bg);
-    color: var(--fg);
-    font-family: "Noto Sans JP", sans-serif;
-    display: flex;
-    justify-content: center;
-    line-height: 1.75;
-  }
-
-  @keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  .page {
-    width: 100%;
-    max-width: 760px;
-    padding: 56px 24px 64px;
-    animation: fadeInUp .5s ease both;
-  }
-
-  .back {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    color: var(--muted);
-    font-size: 13px;
-    font-weight: 500;
-    text-decoration: none;
-    margin-bottom: 28px;
-  }
-  .back:hover { color: var(--accent-text); }
-
-  h1 {
-    font-size: 26px;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-    margin: 0 0 6px;
-  }
-  .meta {
-    font-size: 12.5px;
-    color: var(--muted-strong);
-    margin: 0 0 8px;
-  }
-  .rule {
-    width: 40px;
-    height: 2px;
-    background: var(--accent);
-    border: none;
-    margin: 18px 0 26px;
-  }
-
-  .lead {
-    font-size: 14.5px;
-    color: var(--muted);
-    margin: 0 0 30px;
-  }
-
-  section { margin: 0 0 26px; }
-  h2 {
-    font-size: 17px;
-    font-weight: 700;
-    margin: 0 0 10px;
-    padding-top: 6px;
-  }
-  h2 .num {
-    color: var(--accent-text);
-    margin-right: 8px;
-  }
-  p { margin: 0 0 12px; font-size: 14px; color: var(--fg); }
-  ul { margin: 0 0 12px; padding-left: 1.2em; }
-  li { font-size: 14px; margin-bottom: 7px; }
-  .fine { color: var(--muted); }
-
-  .footer {
-    margin-top: 40px;
-    padding-top: 20px;
-    border-top: 1px solid var(--line);
-    font-size: 12px;
-    color: var(--footer);
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-  .footer a { color: var(--footer); text-decoration: none; }
-  .footer a:hover { color: var(--accent-text); }
-
-  @media (min-width: 760px) {
-    .page { padding: 88px 40px 88px; }
-    h1 { font-size: 32px; }
-    .lead { font-size: 15.5px; }
-    h2 { font-size: 19px; }
-    p, li { font-size: 15px; }
-  }
-
-  /* --- モーション抑制 --- */
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      animation-duration: .001ms !important;
-      animation-iteration-count: 1 !important;
-      transition-duration: .001ms !important;
-      scroll-behavior: auto !important;
-    }
-  }
-  table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
-  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-  th{background:var(--card)}
-  .tablewrap{overflow-x:auto}
-  ol.gou{list-style:none;padding-left:0;margin:6px 0 0}
-  ol.gou .gn{display:inline-block;min-width:2.6em}
+:root{--bg:#fafafa;--fg:#171717;--sub:#525252;--line:#e5e5e5;--acc:#047857}
+@media (prefers-color-scheme:dark){:root{--bg:#171717;--fg:#fafafa;--sub:#a3a3a3;--line:#404040;--acc:#34d399}}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.75 "Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+a{color:var(--acc)}
+h1{font-size:22px;margin:0 0 8px}
+h2{font-size:19px;margin:48px 0 16px;padding-bottom:8px;border-bottom:1px solid var(--fg)}
+p{margin:0 0 16px}
+.back{display:inline-block;padding:8px 0;margin-bottom:24px;font-size:14px}
+b,strong{font-weight:700}
+.page{max-width:840px;margin:0 auto;padding:32px 20px 48px}
+.meta{font-size:14px;color:var(--sub)}
+.rule{border:0;border-top:1px solid var(--line);margin:24px 0}
+h2 .num{margin-right:8px}
+ul,ol{margin:0 0 16px;padding-left:1.5em}
+li{margin-bottom:8px}
+ol.gou{list-style:none;padding-left:0;margin:8px 0 0}
+.gn{margin-right:4px}
+.fine{color:var(--sub)}
+code{font-family:ui-monospace,monospace;font-size:14px}
+.footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--sub)}
 </style>
 </head>
 <body>

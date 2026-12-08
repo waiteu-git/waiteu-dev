@@ -13,57 +13,31 @@
 <link rel="canonical" href="https://waiteu.dev/company">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --paper:#f7f4ef; --card:#fbf9f5; --ink:#2b2723; --sub:#6a6156;
-    --rule:#2b2723; --rule-soft:#ded7ca; --acc:#a84726; --stripe:#f2ede4;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --paper:#1a1613; --card:#231d18; --ink:#f2ede6; --sub:rgba(242,237,230,.64);
-      --rule:#f2ede6; --rule-soft:rgba(242,237,230,.18); --acc:#ef9873; --stripe:#221d18;
-    }
-  }
-
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{background:var(--paper);color:var(--ink);
-    font-family:"IBM Plex Sans JP",sans-serif;line-height:1.75;font-size:15px;
-    -webkit-font-smoothing:antialiased}
-  .mono{font-family:"IBM Plex Mono",monospace}
-  a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
-  :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
-
-  /* ── マストヘッド ── */
-  header{border-bottom:3px solid var(--rule);padding:26px 0 18px}
-  .back{display:inline-block;font-size:13px;color:var(--sub);text-decoration:none;margin:0 0 14px}
-  .back:hover{color:var(--acc)}
-  header h1{margin:0;font-size:26px;font-weight:700;letter-spacing:.01em}
-  .lead{margin:6px 0 0;font-size:14px;color:var(--sub)}
-
-  section{padding:26px 0;border-bottom:1px solid var(--rule-soft)}
-  h2{margin:0 0 14px;font-size:16px;font-weight:700;letter-spacing:.02em;
-    padding-left:12px;border-left:4px solid var(--ink)}
-
-  /* ── 事実の表 ── */
-  dl.info{margin:0}
-  dl.info div{display:grid;grid-template-columns:1fr;gap:2px;padding:11px 0;border-top:1px solid var(--rule-soft)}
-  dl.info div:first-child{border-top:0;padding-top:0}
-  dl.info dt{font-size:12.5px;font-weight:500;color:var(--sub)}
-  dl.info dd{margin:0;font-size:15px;color:var(--ink)}
-  @media(min-width:640px){
-    dl.info div{grid-template-columns:170px 1fr;gap:16px;align-items:baseline}
-  }
-
-  /* ── 提供サービス ── */
-  ul.services{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
-  ul.services li{font-size:14px;line-height:1.85;color:var(--sub);
-    padding-left:16px;border-left:2px solid var(--rule-soft)}
-  ul.services b{display:block;color:var(--ink);font-weight:700}
-
-  footer{padding:20px 0 48px;font-size:12px;color:var(--sub)}
+:root{--bg:#fafafa;--fg:#171717;--sub:#525252;--line:#e5e5e5;--acc:#047857}
+@media (prefers-color-scheme:dark){:root{--bg:#171717;--fg:#fafafa;--sub:#a3a3a3;--line:#404040;--acc:#34d399}}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.75 "Noto Sans JP",sans-serif;overflow-wrap:anywhere}
+a{color:var(--acc)}
+h1{font-size:22px;margin:0 0 8px}
+h2{font-size:19px;margin:48px 0 16px;padding-bottom:8px;border-bottom:1px solid var(--fg)}
+p{margin:0 0 16px}
+.back{display:inline-block;padding:8px 0;margin-bottom:24px;font-size:14px}
+b,strong{font-weight:700}
+.wrap{max-width:840px;margin:0 auto;padding:0 20px}
+header{padding-top:32px}
+dl.info{margin:0}
+dl.info div{display:grid;grid-template-columns:8em 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+dl.info dt{color:var(--sub)}
+dl.info dd{margin:0}
+ul.services{list-style:none;margin:0;padding:0}
+ul.services li{padding:16px 0;border-bottom:1px solid var(--line)}
+ul.services b{display:block;font-size:19px}
+ul.services a{display:block;padding-top:4px}
+footer{margin-top:64px;padding:16px 0 48px;font-size:14px;color:var(--sub)}
+@media (max-width:560px){dl.info div{grid-template-columns:1fr;gap:0}}
 </style>
 </head>
 <body>

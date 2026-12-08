@@ -1,0 +1,57 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>つくり方の方針 — waiteu</title>
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-waiteu-48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-waiteu-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon-waiteu.png">
+<meta name="description" content="waiteuがサービスを作るときの方針です。">
+<link rel="canonical" href="https://waiteu.dev/policy">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://waiteu.dev/policy">
+<meta property="og:title" content="つくり方の方針 — waiteu">
+<meta property="og:description" content="waiteuがサービスを作るときの方針です。">
+<meta property="og:image" content="https://waiteu.dev/og.png?v=3">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@waiteu_dev">
+<meta name="twitter:image" content="https://waiteu.dev/og.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet"><style>
+:root{--bg:#fafafa;--fg:#171717;--sub:#525252;--line:#e5e5e5;--acc:#047857}
+@media (prefers-color-scheme:dark){:root{--bg:#171717;--fg:#fafafa;--sub:#a3a3a3;--line:#404040;--acc:#34d399}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.75 "Noto Sans JP",sans-serif}
+.page{max-width:840px;margin:0 auto;padding:32px 20px 48px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:22px;margin:0}
+a{color:var(--acc)}
+header h1 a{color:var(--fg);text-decoration:none}
+nav{display:flex;gap:4px;margin-right:-12px}
+nav a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:var(--fg)}
+nav .m{width:24px;height:24px}nav .b{width:20px;height:20px}
+h2{font-size:19px;margin:48px 0 0;padding-bottom:8px;border-bottom:1px solid var(--fg)}
+h3{font-size:19px;margin:32px 0 0}
+.grp{margin:20px 0 0;font-size:14px;color:var(--sub)}
+ul{list-style:none;margin:0;padding:0}
+li{border-bottom:1px solid var(--line)}
+.app{display:flex;align-items:center;gap:20px;padding:20px 0;color:var(--fg);text-decoration:none}
+.app img{flex:none;width:72px;height:72px;border-radius:16px}
+.txt{flex:1;min-width:0}
+.app b{display:block;font-size:19px}
+.one{display:block;color:var(--sub);line-height:1.6;word-break:auto-phrase;text-wrap:pretty}
+.c{flex:none;width:24px;height:24px;color:var(--acc)}
+a.app:hover b{color:var(--acc)}
+p{margin:0}
+.note,footer{font-size:14px;color:var(--sub)}
+.note{margin-top:12px}
+footer{margin-top:64px}
+footer p{margin-top:8px}
+.prose p{margin-top:8px}
+.prose .grp{margin-top:40px}
+</style></head><body>
+<!-- Icons: Heroicons (MIT, Copyright (c) Tailwind Labs, Inc.) / Simple Icons (CC0). GitHub and X marks belong to their owners. --><div class="page">
+<header><h1><a href="/">waiteu</a></h1><nav aria-label="連絡先"><a href="mailto:contact@waiteu.dev" aria-label="メール"><svg aria-hidden="true" class="m" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/>
+</svg></a><a href="https://x.com/waiteu_dev" aria-label="X"><svg aria-hidden="true" fill="currentColor" class="b" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a><a href="https://github.com/waiteu-git" aria-label="GitHub"><svg aria-hidden="true" fill="currentColor" class="b" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a></nav></header>
+<main class="prose"><h2>つくり方の方針</h2><p class="grp">For TUS students</p><h3>無料</h3><p>大学向けのサービスでは、お金を取りません。</p><h3>パスワードの扱い</h3><p>パスワードを読み取らず、ログイン情報に触れない設計にしています。</p><h3>最小限のデータ</h3><p>必要のないデータは持たず、持っているデータを外部に渡すこともありません。広告を載せず、行動の追跡もしません。</p><h3>公式との関係</h3><p>あくまで大学の非公式サービスであり、LETUSやCLASSを使いやすくするためのものであってこれらを代替するものではありません。</p><h3>透明性の確保</h3><p>何をしているか説明できるように、変更履歴を公開し、取得するデータの範囲と権限を明示します。</p></main>
+<footer><a href="/policy">つくり方の方針</a>　<a href="/company">事業者情報</a><p>© waiteu ・ 提供：waiteu（個人事業主）</p></footer>
+</div></body></html>
